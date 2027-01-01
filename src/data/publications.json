@@ -1,13 +1,13 @@
 {
   "stats": {
-    "papers_count": "19 peer-review papers / 1 paper in review",
+    "papers_count": "21 peer-review papers / 1 paper in review",
     "citations": {
-      "google_scholar": 300,
-      "scopus": 237
+      "google_scholar": 310,
+      "scopus": 246
     },
     "h_index": {
       "google_scholar": 11,
-      "scopus": 9
+      "scopus": 10
     },
     "links": {
       "google_scholar": "https://scholar.google.com/citations?user=c75h1EcAAAAJ&hl=pl&oi=ao",
@@ -24,6 +24,17 @@
     "Journal of the Geological Society"
   ],
   "papers": [
+        {
+      "id": 21,
+      "year": 2026,
+      "authors": "<b>Bukała M</b>, Padrón-Navarta JA, Menzel MD, López Sánchez-Vizcaíno V, Garrido CJ",
+      "title": "Carbon Sequestration During Serpentinite Dehydration in Warm Subduction Zones Driven by CO<sub>2</sub>–CH<sub>4</sub> Fluid Infiltration",
+      "keywords": "deep carbon cycle; fluid infiltration; high-pressure deserpentinization; magnesite; methane; subduction zones",
+      "journal": "J. Metamorph. Geol.",
+      "volume": "",
+      "doi": "10.1111/jmg.70061",
+      "doi_url": "https://doi.org/10.1111/jmg.70061 "
+    },
         {
       "id": 20,
       "year": 2026,
